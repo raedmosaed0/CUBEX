@@ -1,0 +1,12 @@
+{
+  "name": "cubex",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/serve.js",
+    "test": "node tests/engine.test.js",
+    "build": "node tools/build.js"
+  },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
