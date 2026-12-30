@@ -1,5 +1,3 @@
-<a id="top"></a>
-
 <div align="center">
 
 <picture><img src="assets/hero.svg" alt="CUBEX: 3×3 cube solver and trainer" width="100%"></picture>
@@ -101,15 +99,4 @@ You can upload one square, straight-on photo per face instead, framed like the c
 
 <a id="license"></a>
 
-<picture><img src="assets/h-license.svg" alt="License" width="100%"></picture>
-
-CUBEX is released under the [MIT License](LICENSE).<br>
-`vendor/` contains Three.js (MIT, see [THREE-LICENSE.txt](vendor/THREE-LICENSE.txt)).
-
-<div align="center">
-
-<picture><img src="assets/footer.svg" alt="Thanks for stopping by. Made by Raed Mosaed." width="100%"></picture>
-
-<a href="#top"><img src="assets/btn-top.svg" alt="Back to top" height="40"></a>
-
-</div>
+<picture><img src="assets/license.svg" alt="License: MIT. © 2026 Raed Mosaed" width="100%"></picture>
