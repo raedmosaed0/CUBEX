@@ -95,7 +95,7 @@ You can upload one square, straight-on photo per face instead, framed like the c
 
 <a id="developer"></a>
 
-<p align="center"><img src="assets/dev-top.svg" alt="Developer: Raed Mosaed" width="99.9%" align="top"><br><a href="https://raed-mosaed.vercel.app/"><img src="assets/dev-portfolio.svg" alt="Portfolio" width="33.3%" align="top"></a><a href="https://instagram.com/raed_mosaed"><img src="assets/dev-instagram.svg" alt="Instagram" width="33.3%" align="top"></a><a href="https://github.com/raedmosaed0"><img src="assets/dev-github.svg" alt="GitHub" width="33.3%" align="top"></a></p>
+<p align="center"><img src="assets/dev-top.svg" alt="Developer" width="99.89%" align="top"><br><img src="assets/dev-name.svg" alt="Raed Mosaed" width="75.7%" align="top"><a href="https://raed-mosaed.vercel.app/"><img src="assets/dev-portfolio.svg" alt="Portfolio" width="7.1%" align="top"></a><a href="https://instagram.com/raed_mosaed"><img src="assets/dev-instagram.svg" alt="Instagram" width="7.1%" align="top"></a><a href="https://github.com/raedmosaed0"><img src="assets/dev-github.svg" alt="GitHub" width="9.99%" align="top"></a></p>
 
 <div align="center">
 
