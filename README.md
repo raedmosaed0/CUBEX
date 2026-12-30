@@ -41,18 +41,6 @@ npm run build    # regenerate dist/CUBEX.html
 ```
 `index.html` uses ES modules, so serve it (`npm run dev`) instead of opening it directly.
 
-<a id="deploy"></a>
-
-<img src="assets/h-deploy.svg" alt="Deployment" width="100%">
-
-It is a static site with no environment variables.
-- **One file:** upload `dist/CUBEX.html` as `index.html` to any static host.
-- **Modular:** upload `index.html`, `css/`, `js/` and `vendor/`.
-- **GitHub Pages:** push the folder, then Settings → Pages → deploy from branch.
-- **Netlify / Vercel / Cloudflare Pages:** no build command, publish the project root.
-
-The camera needs a secure context: HTTPS or `localhost`.
-
 <a id="how"></a>
 
 <img src="assets/h-how.svg" alt="How it works" width="100%">
@@ -105,14 +93,17 @@ exactly nine of each. Use even lighting and avoid glare; fix any misreads in the
 You can upload one square, straight-on photo per face instead, framed like the camera grid
 (the cube face filling the middle ~70%).
 
-## Licence note
+<a id="developer"></a>
 
-`vendor/` contains Three.js (MIT, see `vendor/THREE-LICENSE.txt`).
-
----
+<a href="https://amrix.org"><img src="assets/developer.svg" alt="Developer: Raed Mosaed, Full-Stack Developer, Founder and CEO of AMRIX" width="100%"></a>
 
 <div align="center">
 
-Built by **Raed Mosaed** · [AMRIX](https://amrix.org)
+[amrix.org](https://amrix.org) · [GitHub](https://github.com/raedmosaed0)
+
+## License
+
+Released under the [MIT License](LICENSE).<br>
+`vendor/` contains Three.js (MIT, see [THREE-LICENSE.txt](vendor/THREE-LICENSE.txt)).
 
 </div>
