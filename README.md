@@ -95,11 +95,9 @@ You can upload one square, straight-on photo per face instead, framed like the c
 
 <a id="developer"></a>
 
-<a href="https://amrix.org"><img src="assets/developer.svg" alt="Developer: Raed Mosaed, Full-Stack Developer, Founder and CEO of AMRIX" width="100%"></a>
+<p align="center"><img src="assets/dev-top.svg" alt="Developer: Raed Mosaed" width="99.9%" align="top"><br><a href="https://raed-mosaed.vercel.app/"><img src="assets/dev-portfolio.svg" alt="Portfolio" width="33.3%" align="top"></a><a href="https://instagram.com/raed_mosaed"><img src="assets/dev-instagram.svg" alt="Instagram" width="33.3%" align="top"></a><a href="https://github.com/raedmosaed0"><img src="assets/dev-github.svg" alt="GitHub" width="33.3%" align="top"></a></p>
 
 <div align="center">
-
-[amrix.org](https://amrix.org) · [GitHub](https://github.com/raedmosaed0)
 
 ## License
 
