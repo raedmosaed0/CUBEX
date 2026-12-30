@@ -1,6 +1,8 @@
+<a id="top"></a>
+
 <div align="center">
 
-<img src="assets/hero.svg" alt="CUBEX: 3×3 cube solver and trainer" width="100%">
+<picture><img src="assets/hero.svg" alt="CUBEX: 3×3 cube solver and trainer" width="100%"></picture>
 
 
 <a href="#start"><img src="assets/btn-start.svg" alt="Quick start" height="40"></a>
@@ -12,22 +14,22 @@
 
 <a id="about"></a>
 
-<img src="assets/h-about.svg" alt="About" width="100%">
+<picture><img src="assets/h-about.svg" alt="About" width="100%"></picture>
 
 A 3×3 Rubik's Cube solver, scanner, trainer and timer. Vanilla JavaScript, Three.js and a
 Kociemba two-phase solver written from scratch. No backend.
 
 <a id="features"></a>
 
-<img src="assets/features.svg" alt="Features: Solver (two-phase, about 20 moves), Scanner (camera or photo), Algorithms (basics, F2L, OLL, PLL), Timer (best, mean, Ao5, Ao12), Practice (turn layers and undo), Patterns (flags and shapes)" width="100%">
+<picture><img src="assets/features.svg" alt="Features: Solver (two-phase, about 20 moves), Scanner (camera or photo), Algorithms (basics, F2L, OLL, PLL), Timer (best, mean, Ao5, Ao12), Practice (turn layers and undo), Patterns (flags and shapes)" width="100%"></picture>
 
 <a id="stack"></a>
 
-<img src="assets/stack.svg" alt="JavaScript, Three.js, HTML5, CSS3, Web Workers, Node.js, esbuild" width="100%">
+<picture><img src="assets/stack.svg" alt="JavaScript, Three.js, HTML5, CSS3, Web Workers, Node.js, esbuild" width="100%"></picture>
 
 <a id="start"></a>
 
-<img src="assets/h-start.svg" alt="Quick start" width="100%">
+<picture><img src="assets/h-start.svg" alt="Quick start" width="100%"></picture>
 
 **No install:** double-click `dist/CUBEX.html`. Everything, including Three.js and the solver
 worker, is inside that one file.
@@ -43,7 +45,7 @@ npm run build    # regenerate dist/CUBEX.html
 
 <a id="how"></a>
 
-<img src="assets/h-how.svg" alt="How it works" width="100%">
+<picture><img src="assets/h-how.svg" alt="How it works" width="100%"></picture>
 
 - The cube is a 54-character string. Move permutations are derived from 3D geometry, and the
   renderer repaints from that string after every turn, so picture and state cannot drift.
@@ -54,7 +56,7 @@ npm run build    # regenerate dist/CUBEX.html
 
 <a id="layout"></a>
 
-<img src="assets/h-layout.svg" alt="Project layout" width="100%">
+<picture><img src="assets/h-layout.svg" alt="Project layout" width="100%"></picture>
 
 ```
 js/core/cube.js         facelet model, all moves, notation parser, validation
@@ -74,7 +76,7 @@ tests/, tools/          tests, dev server, single-file build
 
 <a id="controls"></a>
 
-<img src="assets/h-controls.svg" alt="Controls" width="100%">
+<picture><img src="assets/h-controls.svg" alt="Controls" width="100%"></picture>
 
 | Where | Input |
 |---|---|
@@ -85,7 +87,7 @@ tests/, tools/          tests, dev server, single-file build
 
 <a id="scan"></a>
 
-<img src="assets/h-scan.svg" alt="Scanning" width="100%">
+<picture><img src="assets/h-scan.svg" alt="Scanning" width="100%"></picture>
 
 Scan in the order White, Red, Green, Yellow, Orange, Blue, holding each face as the on-screen
 instruction says. After six faces, colours are matched against the six centres together, with
@@ -95,13 +97,19 @@ You can upload one square, straight-on photo per face instead, framed like the c
 
 <a id="developer"></a>
 
-<p align="center"><img src="assets/dev-top.svg" alt="Developer" width="99.89%" align="top"><br><img src="assets/dev-name.svg" alt="Raed Mosaed" width="75.7%" align="top"><a href="https://raed-mosaed.vercel.app/"><img src="assets/dev-portfolio.svg" alt="Portfolio" width="7.1%" align="top"></a><a href="https://instagram.com/raed_mosaed"><img src="assets/dev-instagram.svg" alt="Instagram" width="7.1%" align="top"></a><a href="https://github.com/raedmosaed0"><img src="assets/dev-github.svg" alt="GitHub" width="9.99%" align="top"></a></p>
+<p align="center"><picture><img src="assets/dev-top.svg" alt="Developer" width="99.89%" align="top"></picture><br><picture><img src="assets/dev-name.svg" alt="Raed Mosaed" width="75.7%" align="top"></picture><a href="https://raed-mosaed.vercel.app/"><img src="assets/dev-portfolio.svg" alt="Portfolio" width="7.1%" align="top"></a><a href="https://instagram.com/raed_mosaed"><img src="assets/dev-instagram.svg" alt="Instagram" width="7.1%" align="top"></a><a href="https://github.com/raedmosaed0"><img src="assets/dev-github.svg" alt="GitHub" width="9.99%" align="top"></a></p>
+
+<a id="license"></a>
+
+<picture><img src="assets/h-license.svg" alt="License" width="100%"></picture>
+
+CUBEX is released under the [MIT License](LICENSE).<br>
+`vendor/` contains Three.js (MIT, see [THREE-LICENSE.txt](vendor/THREE-LICENSE.txt)).
 
 <div align="center">
 
-## License
+<picture><img src="assets/footer.svg" alt="Thanks for stopping by. Made by Raed Mosaed." width="100%"></picture>
 
-Released under the [MIT License](LICENSE).<br>
-`vendor/` contains Three.js (MIT, see [THREE-LICENSE.txt](vendor/THREE-LICENSE.txt)).
+<a href="#top"><img src="assets/btn-top.svg" alt="Back to top" height="40"></a>
 
 </div>
