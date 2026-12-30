@@ -1,4 +1,5 @@
-import { $, h, icon, toast } from './ui.js';
+import { $, h, toast } from './ui.js';
+import { initSidebar } from './sidebar.js';
 import { store, PALETTES } from './store.js';
 import { SOLVED } from './core/cube.js';
 import { warmUp } from './core/solverClient.js';
@@ -9,17 +10,25 @@ import { scannerView } from './views/scanner.js';
 import { practiceView } from './views/practice.js';
 import { timerView } from './views/timer.js';
 import { algorithmsView } from './views/algorithms.js';
+import { patternsView } from './views/patterns.js';
 import { settingsView } from './views/settings.js';
 
-const ROUTES = [
-  ['overview', 'Overview', 'home', overviewView],
-  ['solver', 'Cube Solver', 'cube', solverView],
-  ['scanner', 'Cube Scanner', 'camera', scannerView],
-  ['practice', 'Practice', 'target', practiceView],
-  ['timer', 'Timer', 'timer', timerView],
-  ['algorithms', 'Algorithms', 'book', algorithmsView],
-  ['settings', 'Settings', 'settings', settingsView],
+// Sidebar groups. A null title has no heading; the last group is pinned to the bottom.
+const GROUPS = [
+  [null, [['overview', 'Overview', 'home', overviewView]]],
+  ['Solve', [
+    ['solver', 'Cube Solver', 'cube', solverView],
+    ['scanner', 'Cube Scanner', 'camera', scannerView],
+  ]],
+  ['Train', [
+    ['practice', 'Practice', 'target', practiceView],
+    ['timer', 'Timer', 'timer', timerView],
+    ['algorithms', 'Algorithms', 'book', algorithmsView],
+    ['patterns', 'Patterns', 'flag', patternsView],
+  ]],
+  [null, [['settings', 'Settings', 'settings', settingsView]]],
 ];
+const ROUTES = GROUPS.flatMap(([, items]) => items);
 
 let cube = null;
 try { cube = new Cube3D(PALETTES[store.settings.palette] ?? PALETTES.classic); } catch (e) { console.warn('WebGL unavailable', e); }
@@ -50,13 +59,13 @@ function applySettings() {
 applySettings();
 store.onChange(applySettings);
 
-const main = $('#main'), nav = $('#nav');
-for (const [id, label, ic, factory] of ROUTES) {
+const main = $('#main');
+for (const [id, , , factory] of ROUTES) {
   views[id] = factory(ctx);
   views[id].el.hidden = true;
   main.append(views[id].el);
-  nav.append(h('a', { href: `#${id}`, 'data-route': id }, icon(ic), h('span', {}, label)));
 }
+const sidebar = initSidebar(GROUPS);
 
 let route = null;
 function navigate() {
@@ -67,7 +76,7 @@ function navigate() {
   if (route) views[route].el.hidden = true;
   route = id;
   views[id].el.hidden = false;
-  for (const a of nav.children) a.setAttribute('aria-current', a.dataset.route === id ? 'page' : 'false');
+  sidebar.setActive(id);
   $('#title').textContent = ROUTES.find((r) => r[0] === id)[1];
   document.title = `${$('#title').textContent} · CUBEX`;
   views[id].enter?.();
@@ -88,5 +97,4 @@ window.addEventListener('keyup', (e) => { if (!typing(e.target)) views[route]?.k
 window.addEventListener('unhandledrejection', (e) => toast(e.reason?.message ?? 'Something went wrong.', 'error'));
 
 navigate();
-const engine = $('#engine');
-warmUp().then(() => { engine.textContent = 'Solver ready'; engine.classList.add('ready'); }, () => { engine.textContent = 'Solver unavailable'; });
+warmUp().then(() => sidebar.setEngine('ready'), () => sidebar.setEngine('error'));

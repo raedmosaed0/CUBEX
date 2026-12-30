@@ -84,4 +84,5 @@ try {
   const { checkAlgorithms } = await import('./algorithms.check.js');
   checkAlgorithms(ALGORITHMS);
 } catch (e) { if (e.code !== 'ERR_MODULE_NOT_FOUND') throw e; }
+(await import('./patterns.check.js')).checkPatterns();
 console.log('All engine tests passed.');

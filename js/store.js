@@ -1,7 +1,7 @@
 /** Settings and solve history, persisted in localStorage. */
 const KEY = 'cubex.v1';
 const DEFAULTS = {
-  settings: { turnMs: 320, effort: 'balanced', dragTurns: true, highlight: true, palette: 'classic', inspection: false, holdMs: 300 },
+  settings: { turnMs: 320, effort: 'balanced', dragTurns: true, highlight: true, palette: 'classic', inspection: false, holdMs: 300, sidebarCollapsed: false },
   history: [],
   solved: 0,
   cube: null,

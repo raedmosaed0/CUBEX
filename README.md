@@ -34,8 +34,10 @@ js/core/vision.js       sticker colour classification
 js/core/stats.js        best, mean, Ao5, Ao12
 js/render/cube3d.js     Three.js cube, orbit/zoom/swipe, turn animation
 js/render/player.js     step-by-step playback
+js/sidebar.js             sidebar navigation, icon rail, drawer, engine status
 js/views/*.js           one module per screen
 js/data/algorithms.js   basics, F2L, 57 OLL, 21 PLL
+js/data/patterns.js       flags and shapes made from a solved cube
 js/store.js             settings and history (localStorage)
 tests/, tools/          tests, dev server, single-file build
 ```
