@@ -19,20 +19,9 @@ Kociemba two-phase solver written from scratch. No backend.
 
 <a id="features"></a>
 
-<img src="assets/h-features.svg" alt="Features" width="100%">
-
-<p align="center">
-  <img src="assets/card-solver.svg" alt="Solver: Two-phase, about 20 moves" width="49%">
-  <img src="assets/card-scanner.svg" alt="Scanner: Camera or photo input" width="49%">
-  <img src="assets/card-algorithms.svg" alt="Algorithms: Basics, F2L, OLL and PLL" width="49%">
-  <img src="assets/card-timer.svg" alt="Timer: Best, mean, Ao5, Ao12" width="49%">
-  <img src="assets/card-practice.svg" alt="Practice: Turn layers and undo" width="49%">
-  <img src="assets/card-patterns.svg" alt="Patterns: Flags and shapes" width="49%">
-</p>
+<img src="assets/features.svg" alt="Features: Solver (two-phase, about 20 moves), Scanner (camera or photo), Algorithms (basics, F2L, OLL, PLL), Timer (best, mean, Ao5, Ao12), Practice (turn layers and undo), Patterns (flags and shapes)" width="100%">
 
 <a id="stack"></a>
-
-<img src="assets/h-stack.svg" alt="Technology stack" width="100%">
 
 <img src="assets/stack.svg" alt="JavaScript, Three.js, HTML5, CSS3, Web Workers, Node.js, esbuild" width="100%">
 
